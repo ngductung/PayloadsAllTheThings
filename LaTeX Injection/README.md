@@ -4,6 +4,7 @@
 
 ## Summary
 
+* [Verification](#verification)
 * [File Manipulation](#file-manipulation)
     * [Read File](#read-file)
     * [Write File](#write-file)
@@ -11,6 +12,14 @@
 * [Cross Site Scripting](#cross-site-scripting)
 * [Labs](#labs)
 * [References](#references)
+
+## Verification
+
+Evaluate the expression "7*7":
+
+```tex
+\the\numexpr 7*7\relax
+```
 
 ## File Manipulation
 
